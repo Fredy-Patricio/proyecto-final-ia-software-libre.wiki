@@ -1,6 +1,6 @@
 Welcome to the proyecto-final-ia-software-libre wiki!
 
-## 1. Introducción
+
 Python se ha consolidado como uno de los lenguajes de programación más utilizados en el campo del análisis de datos debido a su simplicidad, flexibilidad y robustez. Su popularidad también se debe a la capacidad de automatizar procesos, manejar grandes volúmenes de datos y ejecutar análisis estadísticos complejos. Esta versatilidad ha hecho de Python una herramienta indispensable en diversas áreas del conocimiento, desde las ciencias sociales hasta la inteligencia artificial, permitiendo a profesionales y académicos transformar todo tipo de datos en conocimiento.
 
 Un aspecto fundamental para hacer uso de Python en el análisis de datos es que cuenta con una alta disponibilidad de librerías especializadas, muchas de ellas de código abierto. Estas herramientas permiten realizar tareas complejas como limpieza, transformación, visualización y modelado de datos, sin necesidad de licencias costosas. Este nivel de acceso promueve desarrollar nuevo conocimiento y mejorar habilidades analíticas en diversos contextos educativos y profesionales, facilitando el acceso a tecnologías de análisis avanzadas a un público amplio.
@@ -9,4 +9,3 @@ Para el desarrollo de este trabajo final, se empleará un entorno de trabajo bas
 
 El proyecto se desarrollará a partir del análisis de dos fuentes de datos de acceso libre: una en formato CSV y otra almacenada en una base de datos SQLite. A lo largo del trabajo, se realizará la lectura, limpieza, transformación y visualización de estas fuentes utilizando las librerías mencionadas. Finalmente, se presentarán gráficos estadísticos que permitirán interpretar visualmente la información procesada.
 
-## 2. Marco teórico de las tecnologías
