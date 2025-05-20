@@ -1,5 +1,3 @@
-Welcome to the proyecto-final-ia-software-libre wiki!
-
 
 Python se ha consolidado como uno de los lenguajes de programación más utilizados en el campo del análisis de datos debido a su simplicidad, flexibilidad y robustez. Su popularidad también se debe a la capacidad de automatizar procesos, manejar grandes volúmenes de datos y ejecutar análisis estadísticos complejos. Esta versatilidad ha hecho de Python una herramienta indispensable en diversas áreas del conocimiento, desde las ciencias sociales hasta la inteligencia artificial, permitiendo a profesionales y académicos transformar todo tipo de datos en conocimiento.
 
